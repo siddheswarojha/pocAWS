@@ -32,7 +32,7 @@ dependencies {
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
     implementation("software.amazon.awssdk:s3:2.25.66")
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.5.0")
-
+    implementation("software.amazon.awssdk:sqs:2.25.66")
     compileOnly("org.projectlombok:lombok")
 	runtimeOnly("com.mysql:mysql-connector-j")
 	annotationProcessor("org.projectlombok:lombok")
